@@ -1,0 +1,28 @@
+# --- Secrets (never commit) ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# --- Scraper output / generated data ---
+*.xlsx
+*.csv
+combined_output/
+combined_output_/
+konvy/
+lazada/
+shopee/
+tiktok/
+watsons/
+workspace/
+memory/
+browser_session/
+product.json
+test_financial*.json
+cloak_product_konvy.txt

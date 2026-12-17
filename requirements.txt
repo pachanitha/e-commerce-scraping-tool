@@ -1,0 +1,15 @@
+cloakbrowser
+requests
+playwright
+python-dotenv
+pydantic
+pyarrow
+pandas
+beautifulsoup4
+undetected-chromedriver
+selenium
+urllib3
+setuptools
+datetime
+openpyxl
+openai
